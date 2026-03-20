@@ -1,0 +1,193 @@
+// 校招智能平台 · 模拟数据
+
+export const mockJobs = [
+  {
+    id: 1,
+    title: "前端开发工程师",
+    company: "腾讯科技",
+    logo: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=60&h=60&fit=crop",
+    salary: "20-35K",
+    location: "深圳",
+    tags: ["React", "TypeScript", "Node.js"],
+    matchScore: 95,
+    type: "全职",
+    industry: "互联网",
+    deadline: "2026-04-30",
+    headcount: 5,
+    description: "负责公司核心产品的前端开发，参与技术架构设计...",
+    requirements: ["本科及以上", "计算机相关专业", "2年以上经验"],
+    benefits: ["五险一金", "年终奖", "弹性工作", "免费三餐"],
+    isNew: true,
+    isHot: true,
+  },
+  {
+    id: 2,
+    title: "产品经理（校招）",
+    company: "字节跳动",
+    logo: "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=60&h=60&fit=crop",
+    salary: "18-28K",
+    location: "北京",
+    tags: ["产品设计", "数据分析", "用户研究"],
+    matchScore: 88,
+    type: "全职",
+    industry: "互联网",
+    deadline: "2026-05-15",
+    headcount: 10,
+    description: "参与抖音/今日头条核心功能的产品设计与迭代...",
+    requirements: ["本科及以上", "任意专业", "有产品实习经验优先"],
+    benefits: ["六险一金", "期权激励", "健身房", "免费班车"],
+    isNew: true,
+    isHot: false,
+  },
+  {
+    id: 3,
+    title: "Java后端开发",
+    company: "阿里巴巴",
+    logo: "https://images.unsplash.com/photo-1614680376739-414d95ff43df?w=60&h=60&fit=crop",
+    salary: "22-40K",
+    location: "杭州",
+    tags: ["Java", "Spring Boot", "分布式"],
+    matchScore: 72,
+    type: "全职",
+    industry: "电商",
+    deadline: "2026-04-20",
+    headcount: 15,
+    description: "负责阿里电商平台核心模块的后端开发...",
+    requirements: ["本科及以上", "计算机相关专业", "熟悉Java生态"],
+    benefits: ["六险一金", "股票期权", "内部购物折扣"],
+    isNew: false,
+    isHot: true,
+  },
+  {
+    id: 4,
+    title: "数据分析师",
+    company: "美团",
+    logo: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=60&h=60&fit=crop",
+    salary: "15-25K",
+    location: "北京",
+    tags: ["Python", "SQL", "数据可视化"],
+    matchScore: 81,
+    type: "全职",
+    industry: "本地生活",
+    deadline: "2026-05-01",
+    headcount: 8,
+    description: "负责业务数据分析，为产品和运营决策提供数据支持...",
+    requirements: ["本科及以上", "统计/数学/计算机专业"],
+    benefits: ["五险一金", "餐补", "交通补贴"],
+    isNew: false,
+    isHot: false,
+  },
+  {
+    id: 5,
+    title: "UI/UX设计师",
+    company: "网易",
+    logo: "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=60&h=60&fit=crop",
+    salary: "15-22K",
+    location: "广州",
+    tags: ["Figma", "用户体验", "交互设计"],
+    matchScore: 67,
+    type: "全职",
+    industry: "游戏/互联网",
+    deadline: "2026-04-25",
+    headcount: 3,
+    description: "负责网易旗下产品的UI/UX设计工作...",
+    requirements: ["本科及以上", "设计相关专业", "有完整作品集"],
+    benefits: ["五险一金", "年终奖", "游戏福利"],
+    isNew: false,
+    isHot: false,
+  },
+];
+
+export const mockCompanies = [
+  { id: 1, name: "腾讯科技", logo: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=80&h=80&fit=crop", industry: "互联网", size: "10万+人", type: "上市公司", jobCount: 128, verified: true, description: "中国最大的互联网综合服务提供商之一" },
+  { id: 2, name: "字节跳动", logo: "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=80&h=80&fit=crop", industry: "互联网", size: "10万+人", type: "独角兽", jobCount: 256, verified: true, description: "全球化的科技公司，旗下有抖音、今日头条等产品" },
+  { id: 3, name: "华为技术", logo: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=80&h=80&fit=crop", industry: "通信/科技", size: "20万+人", type: "大型企业", jobCount: 89, verified: true, description: "全球领先的ICT基础设施和智能终端提供商" },
+  { id: 4, name: "中国银行", logo: "https://images.unsplash.com/photo-1541354329998-f4d9a9f9297f?w=80&h=80&fit=crop", industry: "金融/银行", size: "30万+人", type: "国有企业", jobCount: 45, verified: true, description: "中国国际化和多元化程度最高的银行" },
+  { id: 5, name: "比亚迪", logo: "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=80&h=80&fit=crop", industry: "新能源汽车", size: "5万+人", type: "上市公司", jobCount: 67, verified: true, description: "全球新能源汽车销量领先企业" },
+];
+
+export const mockApplications = [
+  { id: 1, jobTitle: "前端开发工程师", company: "腾讯科技", appliedDate: "2026-03-10", status: "面试邀请", statusCode: "interview", matchScore: 95 },
+  { id: 2, jobTitle: "产品经理（校招）", company: "字节跳动", appliedDate: "2026-03-08", status: "简历已读", statusCode: "read", matchScore: 88 },
+  { id: 3, jobTitle: "Java后端开发", company: "阿里巴巴", appliedDate: "2026-03-05", status: "初筛通过", statusCode: "passed", matchScore: 72 },
+  { id: 4, jobTitle: "数据分析师", company: "美团", appliedDate: "2026-03-01", status: "不合适", statusCode: "rejected", matchScore: 81 },
+  { id: 5, jobTitle: "UI/UX设计师", company: "网易", appliedDate: "2026-02-28", status: "已投递", statusCode: "submitted", matchScore: 67 },
+];
+
+export const mockResumeScore = {
+  total: 82,
+  dimensions: [
+    { name: "内容完整度", score: 88, max: 100, suggestion: "建议补充项目成果的量化数据" },
+    { name: "关键词匹配", score: 75, max: 100, suggestion: "缺少'微服务'、'Docker'等热门技术关键词" },
+    { name: "排版规范性", score: 90, max: 100, suggestion: "整体排版清晰，建议统一字体大小" },
+    { name: "逻辑结构", score: 78, max: 100, suggestion: "工作经历描述建议使用STAR法则" },
+  ],
+  suggestions: [
+    { type: "error", section: "工作经历", text: "缺乏量化成果，建议将'提升了系统性能'改为'将系统响应时间从800ms优化至200ms，提升75%'" },
+    { type: "warning", section: "技能描述", text: "动词使用单一，建议将'负责'替换为'主导'、'设计'、'优化'等更有力的动词" },
+    { type: "info", section: "自我评价", text: "建议针对目标岗位JD关键词重写，突出'前端性能优化'和'跨端开发'经验" },
+  ]
+};
+
+export const mockInterviewQuestions = [
+  { id: 1, question: "请简单介绍一下你自己，以及你为什么选择前端开发方向？", category: "自我介绍", difficulty: "简单", tips: "控制在2分钟内，突出核心优势" },
+  { id: 2, question: "请描述一个你在项目中遇到的技术难题，以及你是如何解决的？", category: "项目经历", difficulty: "中等", tips: "使用STAR法则：情境-任务-行动-结果" },
+  { id: 3, question: "你如何理解前端性能优化？请举例说明你做过的优化工作。", category: "技术深度", difficulty: "困难", tips: "从加载性能、运行时性能、感知性能三个维度回答" },
+  { id: 4, question: "如果你和团队成员在技术方案上产生分歧，你会怎么处理？", category: "软技能", difficulty: "中等", tips: "体现沟通能力和大局观" },
+];
+
+export const mockDashboardData = {
+  todayStats: {
+    visitors: 1247,
+    applications: 3891,
+    interviews: 156,
+    offers: 23,
+  },
+  totalStats: {
+    students: 8523,
+    companies: 342,
+    jobs: 1891,
+    placements: 2156,
+  },
+  industryDistribution: [
+    { name: "互联网/科技", value: 35, color: "#1A56DB" },
+    { name: "金融/银行", value: 22, color: "#0EA5E9" },
+    { name: "制造/新能源", value: 18, color: "#10B981" },
+    { name: "快消/零售", value: 12, color: "#F59E0B" },
+    { name: "其他", value: 13, color: "#8B5CF6" },
+  ],
+  weeklyApplications: [
+    { day: "周一", count: 420 },
+    { day: "周二", count: 380 },
+    { day: "周三", count: 510 },
+    { day: "周四", count: 490 },
+    { day: "周五", count: 620 },
+    { day: "周六", count: 280 },
+    { day: "周日", count: 190 },
+  ],
+  alerts: [
+    { id: 1, type: "warning", title: "就业风险预警", desc: "计算机学院有23名学生超过60天未投递简历", time: "10分钟前", urgent: true },
+    { id: 2, type: "error", title: "异常招聘行为", desc: "企业'XX科技'发布的岗位薪资与行业均值偏差超过200%", time: "1小时前", urgent: true },
+    { id: 3, type: "info", title: "招聘会报名提醒", desc: "2026春季双选会报名企业已达150家，超出场地容量", time: "2小时前", urgent: false },
+  ],
+  employmentRate: {
+    current: 68.5,
+    target: 85,
+    lastYear: 72.3,
+  },
+  topMajors: [
+    { major: "计算机科学", rate: 92, count: 456 },
+    { major: "软件工程", rate: 89, count: 389 },
+    { major: "电子信息", rate: 85, count: 312 },
+    { major: "金融学", rate: 78, count: 267 },
+    { major: "会计学", rate: 71, count: 234 },
+  ],
+};
+
+export const mockEnterpriseResumes = [
+  { id: 1, name: "张三", school: "清华大学", major: "计算机科学", gpa: "3.8/4.0", aiScore: 95, tags: ["匹配度高", "待沟通"], skills: ["React", "TypeScript", "Node.js"], internships: 2, status: "待处理" },
+  { id: 2, name: "李四", school: "北京大学", major: "软件工程", gpa: "3.6/4.0", aiScore: 88, tags: ["专业对口"], skills: ["Vue.js", "Python", "MySQL"], internships: 1, status: "已查看" },
+  { id: 3, name: "王五", school: "浙江大学", major: "信息工程", gpa: "3.9/4.0", aiScore: 92, tags: ["匹配度高", "实习经历丰富"], skills: ["Java", "Spring", "Redis"], internships: 3, status: "邀请面试" },
+  { id: 4, name: "赵六", school: "上海交通大学", major: "计算机科学", gpa: "3.5/4.0", aiScore: 76, tags: ["需进一步了解"], skills: ["C++", "算法", "Linux"], internships: 1, status: "待处理" },
+  { id: 5, name: "陈七", school: "华中科技大学", major: "软件工程", gpa: "3.7/4.0", aiScore: 83, tags: ["专业对口"], skills: ["React", "Node.js", "MongoDB"], internships: 2, status: "已查看" },
+];
